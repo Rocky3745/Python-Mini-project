@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Emergency Fund",
+    "target_amount": 100000.0,
+    "deadline": "31-12-2025",
+    "created_at": "01-01-2024"
+  },
+  {
+    "name": "Home Renovation",
+    "target_amount": 500000.0,
+    "deadline": "31-12-2025",
+    "created_at": "01-01-2024"
+  },
+  {
+    "name": "New Electric Car",
+    "target_amount": 1500000.0,
+    "deadline": "30-06-2025",
+    "created_at": "01-01-2024"
+  }
+]

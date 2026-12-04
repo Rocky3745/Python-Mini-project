@@ -1,0 +1,221 @@
+﻿id,date,type,amount,category,payment_mode,description
+1,01-01-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+2,01-01-2024,Expense,480,Food,UPI,Zomato dinner order
+3,01-01-2024,Expense,180,Food,UPI,Morning coffee and snacks at cafe
+4,02-01-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+5,03-01-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+6,06-01-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+7,08-01-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+8,09-01-2024,Expense,390,Food,UPI,Swiggy food delivery
+9,11-01-2024,Expense,2700,Bills,NetBanking,Electricity bill payment
+10,12-01-2024,Expense,179,Entertainment,Card,Spotify premium family music
+11,13-01-2024,Expense,450,Transport,UPI,Uber cab ride to office
+12,15-01-2024,Expense,999,Bills,NetBanking,Wifi broadband monthly recharge
+13,15-01-2024,Expense,260,Food,UPI,Morning coffee and snacks at cafe
+14,15-01-2024,Expense,18500,Shopping,Card,Amazon Republic Day sale electronics
+15,18-01-2024,Expense,799,Food,Card,Dominos pizza party with friends
+16,18-01-2024,Expense,580,Transport,UPI,Uber cab ride to office
+17,19-01-2024,Expense,799,Food,Card,Dominos pizza party with friends
+18,19-01-2024,Expense,180,Transport,Cash,Ola auto fare commute
+19,23-01-2024,Expense,3400,Food,Card,Dinner at fine dining restaurant
+20,23-01-2024,Expense,1150,Food,Card,Dominos pizza party with friends
+21,24-01-2024,Expense,640,Health,UPI,Apollo pharmacy medicines
+22,26-01-2024,Expense,480,Food,UPI,Zomato dinner order
+23,26-01-2024,Expense,580,Transport,UPI,Uber cab ride to office
+24,27-01-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+25,28-01-2024,Expense,1000,Transport,UPI,Metro card recharge at station
+26,29-01-2024,Expense,180,Food,UPI,Morning coffee and snacks at cafe
+27,31-01-2024,Expense,1200,Food,Card,Grocery shopping at supermarket
+28,01-02-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+29,03-02-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+30,03-02-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+31,06-02-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+32,06-02-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+33,07-02-2024,Expense,2200,Food,Card,Dinner at fine dining restaurant
+34,07-02-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+35,08-02-2024,Expense,710,Food,UPI,Swiggy food delivery
+36,08-02-2024,Expense,620,Food,UPI,Zomato dinner order
+37,08-02-2024,Expense,2500,Health,Card,Gold gym monthly membership fees
+38,09-02-2024,Expense,90,Transport,Cash,Ola auto fare commute
+39,11-02-2024,Expense,710,Food,UPI,Swiggy food delivery
+40,12-02-2024,Expense,179,Entertainment,Card,Spotify premium family music
+41,12-02-2024,Expense,90,Transport,Cash,Ola auto fare commute
+42,13-02-2024,Expense,1850,Food,Card,Grocery shopping at supermarket
+43,13-02-2024,Expense,1200,Food,Card,Grocery shopping at supermarket
+44,17-02-2024,Expense,1500,Transport,Card,Petrol fill at shell station
+45,18-02-2024,Expense,1199,Bills,NetBanking,Wifi broadband monthly recharge
+46,18-02-2024,Income,28000,Income,NetBanking,Freelance mobile app UI development
+47,19-02-2024,Expense,479,Bills,UPI,Mobile recharge prepaid plan
+48,22-02-2024,Expense,1200,Food,Card,Grocery shopping at supermarket
+49,23-02-2024,Expense,3400,Food,Card,Dinner at fine dining restaurant
+50,24-02-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+51,24-02-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+52,25-02-2024,Expense,220,Transport,UPI,Uber cab ride to office
+53,29-02-2024,Expense,1500,Transport,Card,Petrol fill at shell station
+54,29-02-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+55,01-03-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+56,01-03-2024,Expense,620,Food,UPI,Zomato dinner order
+57,03-03-2024,Expense,1500,Transport,Card,Petrol fill at shell station
+58,04-03-2024,Expense,3100,Food,Card,Grocery shopping at supermarket
+59,05-03-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+60,05-03-2024,Expense,2500,Transport,Card,Petrol fill at shell station
+61,06-03-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+62,06-03-2024,Expense,799,Food,Card,Dominos pizza party with friends
+63,06-03-2024,Expense,1000,Transport,UPI,Metro card recharge at station
+64,07-03-2024,Expense,2700,Bills,NetBanking,Electricity bill payment
+65,08-03-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+66,09-03-2024,Expense,180,Food,UPI,Morning coffee and snacks at cafe
+67,12-03-2024,Expense,179,Entertainment,Card,Spotify premium family music
+68,12-03-2024,Expense,240,Food,UPI,Swiggy food delivery
+69,17-03-2024,Expense,620,Food,UPI,Zomato dinner order
+70,20-03-2024,Expense,390,Food,UPI,Swiggy food delivery
+71,20-03-2024,Expense,3100,Food,Card,Grocery shopping at supermarket
+72,20-03-2024,Expense,650,Shopping,UPI,Purchased reference books on Amazon
+73,21-03-2024,Expense,719,Bills,UPI,Mobile recharge prepaid plan
+74,24-03-2024,Expense,719,Bills,UPI,Mobile recharge prepaid plan
+75,24-03-2024,Expense,2500,Health,Card,Gold gym monthly membership fees
+76,25-03-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+77,25-03-2024,Expense,180,Transport,Cash,Ola auto fare commute
+78,27-03-2024,Expense,3400,Food,Card,Dinner at fine dining restaurant
+79,28-03-2024,Expense,12400,Shopping,Card,Flipkart spring festival shopping spree
+80,29-03-2024,Expense,1850,Food,Card,Grocery shopping at supermarket
+81,31-03-2024,Expense,3400,Food,Card,Dinner at fine dining restaurant
+82,31-03-2024,Expense,180,Transport,Cash,Ola auto fare commute
+83,01-04-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+84,02-04-2024,Expense,240,Food,UPI,Swiggy food delivery
+85,02-04-2024,Expense,2500,Transport,Card,Petrol fill at shell station
+86,03-04-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+87,03-04-2024,Expense,3400,Food,Card,Dinner at fine dining restaurant
+88,03-04-2024,Expense,180,Food,UPI,Morning coffee and snacks at cafe
+89,04-04-2024,Expense,850,Food,UPI,Zomato dinner order
+90,06-04-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+91,06-04-2024,Expense,1000,Transport,UPI,Metro card recharge at station
+92,07-04-2024,Expense,180,Food,UPI,Morning coffee and snacks at cafe
+93,07-04-2024,Expense,180,Transport,Cash,Ola auto fare commute
+94,08-04-2024,Expense,580,Transport,UPI,Uber cab ride to office
+95,09-04-2024,Expense,299,Bills,UPI,Mobile recharge prepaid plan
+96,09-04-2024,Expense,2200,Food,Card,Dinner at fine dining restaurant
+97,11-04-2024,Expense,340,Transport,UPI,Uber cab ride to office
+98,12-04-2024,Expense,179,Entertainment,Card,Spotify premium family music
+99,14-04-2024,Expense,2000,Transport,Card,Petrol fill at shell station
+100,15-04-2024,Expense,140,Transport,Cash,Ola auto fare commute
+101,16-04-2024,Expense,710,Food,UPI,Swiggy food delivery
+102,24-04-2024,Expense,999,Bills,NetBanking,Wifi broadband monthly recharge
+103,24-04-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+104,26-04-2024,Expense,799,Food,Card,Dominos pizza party with friends
+105,28-04-2024,Expense,220,Transport,UPI,Uber cab ride to office
+106,29-04-2024,Expense,620,Food,UPI,Zomato dinner order
+107,01-05-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+108,02-05-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+109,02-05-2024,Expense,260,Food,UPI,Morning coffee and snacks at cafe
+110,02-05-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+111,06-05-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+112,07-05-2024,Expense,1850,Food,Card,Grocery shopping at supermarket
+113,09-05-2024,Expense,1150,Food,Card,Dominos pizza party with friends
+114,12-05-2024,Expense,179,Entertainment,Card,Spotify premium family music
+115,13-05-2024,Expense,850,Food,UPI,Zomato dinner order
+116,13-05-2024,Expense,340,Transport,UPI,Uber cab ride to office
+117,13-05-2024,Expense,640,Health,UPI,Apollo pharmacy medicines
+118,14-05-2024,Expense,1199,Bills,NetBanking,Wifi broadband monthly recharge
+119,14-05-2024,Expense,3400,Food,Card,Dinner at fine dining restaurant
+120,14-05-2024,Income,35000,Income,NetBanking,Freelance API integration and backend consulting
+121,16-05-2024,Expense,710,Food,UPI,Swiggy food delivery
+122,19-05-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+123,20-05-2024,Expense,340,Transport,UPI,Uber cab ride to office
+124,20-05-2024,Expense,580,Transport,UPI,Uber cab ride to office
+125,22-05-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+126,23-05-2024,Expense,799,Food,Card,Dominos pizza party with friends
+127,24-05-2024,Expense,1800,Bills,NetBanking,Electricity bill payment
+128,24-05-2024,Expense,1200,Food,Card,Grocery shopping at supermarket
+129,25-05-2024,Expense,920,Shopping,UPI,Purchased reference books on Amazon
+130,26-05-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+131,28-05-2024,Expense,90,Transport,Cash,Ola auto fare commute
+132,29-05-2024,Expense,480,Food,UPI,Zomato dinner order
+133,30-05-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+134,30-05-2024,Expense,500,Transport,UPI,Metro card recharge at station
+135,31-05-2024,Expense,350,Food,UPI,Zomato dinner order
+136,01-06-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+137,02-06-2024,Expense,450,Transport,UPI,Uber cab ride to office
+138,04-06-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+139,04-06-2024,Expense,480,Food,UPI,Zomato dinner order
+140,06-06-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+141,07-06-2024,Expense,420,Bills,NetBanking,Municipal water bill online
+142,08-06-2024,Expense,15800,Shopping,Card,Shopping mall clothes and home decor
+143,09-06-2024,Expense,1199,Bills,NetBanking,Wifi broadband monthly recharge
+144,09-06-2024,Expense,1850,Food,Card,Grocery shopping at supermarket
+145,09-06-2024,Expense,220,Transport,UPI,Uber cab ride to office
+146,09-06-2024,Expense,180,Transport,Cash,Ola auto fare commute
+147,10-06-2024,Expense,710,Food,UPI,Swiggy food delivery
+148,10-06-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+149,11-06-2024,Expense,180,Transport,Cash,Ola auto fare commute
+150,12-06-2024,Expense,179,Entertainment,Card,Spotify premium family music
+151,15-06-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+152,15-06-2024,Expense,649,Education,Card,Udemy programming course certification
+153,17-06-2024,Expense,620,Food,UPI,Zomato dinner order
+154,18-06-2024,Expense,220,Transport,UPI,Uber cab ride to office
+155,21-06-2024,Expense,1000,Transport,UPI,Metro card recharge at station
+156,21-06-2024,Expense,2000,Transport,Card,Petrol fill at shell station
+157,25-06-2024,Expense,180,Transport,Cash,Ola auto fare commute
+158,25-06-2024,Expense,1150,Health,UPI,Apollo pharmacy medicines
+159,27-06-2024,Expense,340,Food,UPI,Morning coffee and snacks at cafe
+160,29-06-2024,Expense,520,Food,UPI,Swiggy food delivery
+161,29-06-2024,Expense,520,Food,UPI,Swiggy food delivery
+162,30-06-2024,Expense,1200,Food,Card,Grocery shopping at supermarket
+163,30-06-2024,Expense,1600,Food,Card,Dinner at fine dining restaurant
+164,01-07-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+165,01-07-2024,Expense,520,Food,UPI,Swiggy food delivery
+166,03-07-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+167,04-07-2024,Expense,3100,Food,Card,Grocery shopping at supermarket
+168,04-07-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+169,06-07-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+170,08-07-2024,Expense,710,Food,UPI,Swiggy food delivery
+171,08-07-2024,Expense,480,Food,UPI,Zomato dinner order
+172,09-07-2024,Expense,240,Food,UPI,Swiggy food delivery
+173,11-07-2024,Expense,500,Transport,UPI,Metro card recharge at station
+174,12-07-2024,Expense,179,Entertainment,Card,Spotify premium family music
+175,12-07-2024,Expense,1850,Food,Card,Grocery shopping at supermarket
+176,13-07-2024,Expense,850,Food,UPI,Zomato dinner order
+177,16-07-2024,Expense,299,Bills,UPI,Mobile recharge prepaid plan
+178,18-07-2024,Expense,999,Bills,NetBanking,Wifi broadband monthly recharge
+179,19-07-2024,Expense,500,Transport,UPI,Metro card recharge at station
+180,20-07-2024,Expense,1600,Food,Card,Dinner at fine dining restaurant
+181,21-07-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+182,22-07-2024,Expense,650,Transport,Cash,City bus pass monthly renewal
+183,22-07-2024,Income,24500,Income,UPI,Freelance Python data processing project
+184,26-07-2024,Expense,710,Food,UPI,Swiggy food delivery
+185,26-07-2024,Expense,1499,Food,Card,Dominos pizza party with friends
+186,28-07-2024,Expense,1600,Food,Card,Dinner at fine dining restaurant
+187,28-07-2024,Expense,1200,Health,UPI,Consultation fees to doctor
+188,29-07-2024,Expense,500,Transport,UPI,Metro card recharge at station
+189,30-07-2024,Expense,390,Food,UPI,Swiggy food delivery
+190,31-07-2024,Expense,1000,Transport,UPI,Metro card recharge at station
+191,31-07-2024,Expense,220,Transport,UPI,Uber cab ride to office
+192,01-08-2024,Income,85000,Income,NetBanking,Monthly salary credited by Tech Corp
+193,02-08-2024,Expense,22000,Bills,NetBanking,House rent paid to landlord
+194,03-08-2024,Expense,2200,Food,Card,Dinner at fine dining restaurant
+195,03-08-2024,Expense,1000,Transport,UPI,Metro card recharge at station
+196,03-08-2024,Expense,180,Transport,Cash,Ola auto fare commute
+197,05-08-2024,Expense,220,Transport,UPI,Uber cab ride to office
+198,06-08-2024,Expense,649,Entertainment,Card,Netflix 4K UHD subscription
+199,10-08-2024,Expense,1850,Food,Card,Grocery shopping at supermarket
+200,10-08-2024,Expense,90,Transport,Cash,Ola auto fare commute
+201,12-08-2024,Expense,179,Entertainment,Card,Spotify premium family music
+202,13-08-2024,Expense,299,Bills,UPI,Mobile recharge prepaid plan
+203,13-08-2024,Expense,2200,Food,Card,Dinner at fine dining restaurant
+204,13-08-2024,Expense,180,Food,UPI,Morning coffee and snacks at cafe
+205,14-08-2024,Expense,2200,Food,Card,Dinner at fine dining restaurant
+206,14-08-2024,Expense,24999,Shopping,Card,Amazon Great Freedom festival smartphone
+207,15-08-2024,Expense,2000,Transport,Card,Petrol fill at shell station
+208,16-08-2024,Expense,180,Transport,Cash,Ola auto fare commute
+209,18-08-2024,Expense,390,Food,UPI,Swiggy food delivery
+210,18-08-2024,Expense,2500,Health,Card,Gold gym monthly membership fees
+211,20-08-2024,Expense,2700,Bills,NetBanking,Electricity bill payment
+212,20-08-2024,Expense,1200,Food,Card,Grocery shopping at supermarket
+213,20-08-2024,Expense,260,Food,UPI,Morning coffee and snacks at cafe
+214,22-08-2024,Expense,1150,Food,Card,Dominos pizza party with friends
+215,22-08-2024,Expense,1600,Food,Card,Dinner at fine dining restaurant
+216,22-08-2024,Expense,180,Transport,Cash,Ola auto fare commute
+217,24-08-2024,Expense,1199,Bills,NetBanking,Wifi broadband monthly recharge
+218,24-08-2024,Expense,2400,Food,Card,Grocery shopping at supermarket
+219,24-08-2024,Expense,799,Education,Card,Udemy programming course certification
+220,26-08-2024,Expense,650,Transport,Cash,City bus pass monthly renewal

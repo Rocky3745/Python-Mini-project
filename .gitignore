@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing / caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backups, quarantined rows, and logs
+*.bak
+*.skipped.csv
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local generated browser probes / temporary artifacts
+reports/dash.png
+reports/dom_dashboard.html
+reports/test_*.png
